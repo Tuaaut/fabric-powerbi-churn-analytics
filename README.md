@@ -8,6 +8,7 @@ End-to-end analytics portfolio project using Microsoft Fabric, Power BI, SQL, Py
 - [Current progress log](project_progress_log.md)
 - [Power BI DAX measures](dax/measures.md)
 - [GitHub ready checklist](docs/github_ready_checklist.md)
+- [Business story presentation](docs/presentation/customer-churn-intelligence-business-story.pptx)
 
 ## Goal
 
@@ -76,6 +77,12 @@ https://app.fabric.microsoft.com/groups/2091f799-24d0-4989-8d2e-b4ec90ec09df/rep
 ## Dashboard Screenshots
 
 Screenshots were captured from Power BI full-screen view mode.
+
+Business story deck:
+
+```text
+docs/presentation/customer-churn-intelligence-business-story.pptx
+```
 
 ### Executive Overview
 

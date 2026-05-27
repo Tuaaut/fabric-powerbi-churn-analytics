@@ -9,6 +9,7 @@ desktop.ini
 
 # Local generated backups from report-editing iterations
 powerbi/_backups/
+outputs/
 
 # Downloaded local tooling binaries
 tools/pbi-tools/
