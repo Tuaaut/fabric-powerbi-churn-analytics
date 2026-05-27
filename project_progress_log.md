@@ -1307,6 +1307,28 @@ docs/screenshots/04_data_pipeline_model_quality.png
 
 README now embeds all four screenshots and includes the published report URL.
 
+## Public Publish And Presentation
+
+On 2026-05-28, Publish to web was attempted from the Power BI Service report through:
+
+```text
+File -> Embed report -> Publish to web (public)
+```
+
+Fabric returned:
+
+```text
+Contact your admin to enable embed code creation
+```
+
+So a no-auth public interactive report link cannot be generated until the Power BI admin enables Publish to web embed code creation for the tenant/user.
+
+A business-story presentation was created and pushed to GitHub:
+
+```text
+docs/presentation/customer-churn-intelligence-business-story.pptx
+```
+
 ## Immediate Next Step To Resume From Windows
 
 Open the local Power BI project:
