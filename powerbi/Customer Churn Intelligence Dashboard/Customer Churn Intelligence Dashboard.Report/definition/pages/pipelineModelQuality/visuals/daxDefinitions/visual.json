@@ -1,0 +1,108 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "daxDefinitions",
+  "position": {
+    "x": 24,
+    "y": 424,
+    "z": 4000,
+    "height": 236,
+    "width": 590,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Key DAX Definitions",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "fontFace": "Segoe UI Semibold",
+                      "color": "#F8FAFC"
+                    }
+                  },
+                  {
+                    "value": "\n1. Total Customers = COUNTROWS(gold_fact_customer)\n2. Churn Rate = Churned Customers / Total Customers\n3. Monthly Revenue = SUM(monthly_charges)\n4. Revenue At Risk = churned monthly charges",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "fontFace": "Segoe UI",
+                      "color": "#CBD5E1"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0B1220'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#A78BFA'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI local/cache artifacts
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/cache/
+
+# Local generated backups from report-editing iterations
+powerbi/_backups/
+
+# Downloaded local tooling binaries
+tools/pbi-tools/
+tools/pbi-tools*.zip
+
+# Python and notebook runtime noise
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.venv/
+venv/

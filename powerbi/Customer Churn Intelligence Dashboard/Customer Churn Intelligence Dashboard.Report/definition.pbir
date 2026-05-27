@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/67cc81ee-4891-48e1-b4bb-8711e34dd13d/fabric-churn-analytics;initial catalog=\"Churn Analytics Semantic Model\";access mode=readonly;integrated security=ClaimsToken;semanticmodelid=45f63ed4-1ed9-440f-83b3-83dd930948e8"
+    }
+  }
+}
