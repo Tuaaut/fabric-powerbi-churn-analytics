@@ -74,6 +74,13 @@ Published report:
 https://app.fabric.microsoft.com/groups/2091f799-24d0-4989-8d2e-b4ec90ec09df/reports/2a752fb3-9e93-4668-8ed2-74b5cd5a3320/7a78b56deacdb399ffd8?experience=power-bi
 ```
 
+Public embed status:
+
+```text
+Publish to web admin setting is enabled, but this Fabric semantic-model/live-connected report is not eligible for Publish to web.
+For a no-auth public interactive link, build a separate Import-mode public demo report from the public sample CSV.
+```
+
 ## Dashboard Screenshots
 
 Screenshots were captured from Power BI full-screen view mode.

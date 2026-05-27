@@ -1315,13 +1315,29 @@ On 2026-05-28, Publish to web was attempted from the Power BI Service report thr
 File -> Embed report -> Publish to web (public)
 ```
 
-Fabric returned:
+First blocker:
 
 ```text
 Contact your admin to enable embed code creation
 ```
 
-So a no-auth public interactive report link cannot be generated until the Power BI admin enables Publish to web embed code creation for the tenant/user.
+The tenant setting was then enabled in the Fabric Admin portal:
+
+```text
+Admin portal -> Tenant settings -> Export and sharing settings -> Publish to web
+Allow users to create new embed codes: enabled
+Apply to: The entire organization
+```
+
+Fabric confirmed the admin change would apply within 15 minutes.
+
+Second blocker after retrying Publish to web:
+
+```text
+You can't create an embed code because the report is not eligible for use with Publish to web.
+```
+
+Likely cause: the report is a thin/live-connected report against the Fabric semantic model / Direct Lake source. Microsoft Publish to web does not support reports using live connection data sources. To get a no-auth public interactive report, create a separate public-demo report using Import mode over the public CSV/sample data, then publish that import-mode report to Power BI Service and use Publish to web.
 
 A business-story presentation was created and pushed to GitHub:
 
