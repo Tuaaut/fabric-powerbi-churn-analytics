@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "customersByChurnStatus",
   "position": {
-    "x": 874,
-    "y": 438,
-    "z": 6000,
-    "height": 190,
-    "width": 382,
-    "tabOrder": 6000
+    "x": 888.60007132384987,
+    "y": 568.46059357292859,
+    "z": 11000,
+    "height": 189.89261798153504,
+    "width": 381.00249633474658,
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "clusteredBarChart",

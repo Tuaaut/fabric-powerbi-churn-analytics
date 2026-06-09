@@ -23,11 +23,11 @@
                       "Entity": "gold_dim_payment"
                     }
                   },
-                  "Property": "payment_method"
+                  "Property": "Payment Method"
                 }
               },
-              "queryRef": "gold_dim_payment.payment_method",
-              "nativeQueryRef": "payment_method",
+              "queryRef": "gold_dim_payment.Payment Method",
+              "nativeQueryRef": "Payment Method",
               "active": true
             }
           ]

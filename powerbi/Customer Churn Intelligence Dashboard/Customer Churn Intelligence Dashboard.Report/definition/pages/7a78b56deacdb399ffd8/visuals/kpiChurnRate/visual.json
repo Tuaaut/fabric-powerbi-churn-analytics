@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "kpiChurnRate",
   "position": {
     "x": 438,
-    "y": 92,
-    "z": 1002,
-    "height": 100,
-    "width": 195,
-    "tabOrder": 1002
+    "y": 145.39394239661777,
+    "z": 3000,
+    "height": 101,
+    "width": 197,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -54,9 +54,6 @@
     "objects": {
       "fillCustom": [
         {
-          "selector": {
-            "id": "default"
-          },
           "properties": {
             "fillColor": {
               "solid": {
@@ -69,14 +66,14 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ],
       "value": [
         {
-          "selector": {
-            "id": "default"
-          },
           "properties": {
             "fontColor": {
               "solid": {
@@ -96,14 +93,14 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ],
       "label": [
         {
-          "selector": {
-            "id": "default"
-          },
           "properties": {
             "fontColor": {
               "solid": {
@@ -123,6 +120,25 @@
                 }
               }
             }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "cardCalloutArea": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ]

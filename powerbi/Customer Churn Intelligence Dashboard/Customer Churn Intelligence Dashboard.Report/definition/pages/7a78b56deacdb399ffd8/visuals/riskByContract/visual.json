@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "riskByContract",
   "position": {
-    "x": 24,
-    "y": 438,
-    "z": 4000,
-    "height": 190,
-    "width": 382,
-    "tabOrder": 4000
+    "x": 24.345207433530135,
+    "y": 568.46059357292859,
+    "z": 9000,
+    "height": 189.89261798153504,
+    "width": 383.43701707809959,
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -23,11 +23,11 @@
                       "Entity": "gold_dim_contract"
                     }
                   },
-                  "Property": "contract_type"
+                  "Property": "Contract Type"
                 }
               },
-              "queryRef": "gold_dim_contract.contract_type",
-              "nativeQueryRef": "contract_type",
+              "queryRef": "gold_dim_contract.Contract Type",
+              "nativeQueryRef": "Contract Type",
               "active": true
             }
           ]

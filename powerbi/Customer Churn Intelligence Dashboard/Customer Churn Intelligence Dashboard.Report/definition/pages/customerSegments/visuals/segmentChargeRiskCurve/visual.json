@@ -23,11 +23,11 @@
                       "Entity": "gold_fact_customer"
                     }
                   },
-                  "Property": "monthly_charge_band"
+                  "Property": "Monthly Charge Band"
                 }
               },
-              "queryRef": "gold_fact_customer.monthly_charge_band",
-              "nativeQueryRef": "monthly_charge_band",
+              "queryRef": "gold_fact_customer.Monthly Charge Band",
+              "nativeQueryRef": "Monthly Charge Band",
               "active": true
             }
           ]
@@ -61,7 +61,7 @@
                     "Entity": "gold_fact_customer"
                   }
                 },
-                "Property": "monthly_charge_band"
+                "Property": "Monthly Charge Band"
               }
             },
             "direction": "Ascending"

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "139c57442280a8313199",
   "position": {
-    "x": 638,
-    "y": 220,
-    "z": 3000,
-    "height": 190,
-    "width": 590,
-    "tabOrder": 3000
+    "x": 664.62416293537262,
+    "y": 292.14248920236162,
+    "z": 8000,
+    "height": 187.45809723818203,
+    "width": 589.15401989142924,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -23,11 +23,11 @@
                       "Entity": "gold_fact_customer"
                     }
                   },
-                  "Property": "tenure_band"
+                  "Property": "Tenure Band"
                 }
               },
-              "queryRef": "gold_fact_customer.tenure_band",
-              "nativeQueryRef": "tenure_band",
+              "queryRef": "gold_fact_customer.Tenure Band",
+              "nativeQueryRef": "Tenure Band",
               "active": true
             }
           ]

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "2808a795efca3e8ddcce",
   "position": {
-    "x": 24,
-    "y": 220,
-    "z": 2000,
-    "height": 190,
-    "width": 590,
-    "tabOrder": 2000
+    "x": 24.345207433530135,
+    "y": 292.14248920236162,
+    "z": 7000,
+    "height": 187.45809723818203,
+    "width": 590.37128026310575,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -23,11 +23,11 @@
                       "Entity": "gold_dim_contract"
                     }
                   },
-                  "Property": "contract_type"
+                  "Property": "Contract Type"
                 }
               },
-              "queryRef": "gold_dim_contract.contract_type",
-              "nativeQueryRef": "contract_type",
+              "queryRef": "gold_dim_contract.Contract Type",
+              "nativeQueryRef": "Contract Type",
               "active": true
             }
           ]

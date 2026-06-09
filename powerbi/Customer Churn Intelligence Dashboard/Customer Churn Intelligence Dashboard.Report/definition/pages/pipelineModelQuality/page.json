@@ -3,7 +3,7 @@
   "name": "pipelineModelQuality",
   "displayName": "Data Pipeline / Model Quality",
   "displayOption": "FitToPage",
-  "height": 720,
+  "height": 900,
   "width": 1280,
   "objects": {
     "background": [

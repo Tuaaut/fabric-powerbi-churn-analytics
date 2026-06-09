@@ -12,6 +12,11 @@
   ],
   "background": "#0F172A",
   "foreground": "#F8FAFC",
+  "firstLevelElements": "#F8FAFC",
+  "secondLevelElements": "#CBD5E1",
+  "thirdLevelElements": "#1F2937",
+  "fourthLevelElements": "#64748B",
+  "secondaryBackground": "#111827",
   "tableAccent": "#38BDF8",
   "good": "#22C55E",
   "neutral": "#F59E0B",
@@ -77,6 +82,44 @@
               }
             },
             "transparency": 0
+          }
+        ],
+        "outspacePane": [
+          {
+            "backgroundColor": {
+              "solid": {
+                "color": "#0F172A"
+              }
+            },
+            "transparency": 0,
+            "border": true,
+            "borderColor": {
+              "solid": {
+                "color": "#334155"
+              }
+            }
+          }
+        ],
+        "filterCard": [
+          {
+            "$id": "Applied",
+            "transparency": 0,
+            "foregroundColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "border": true
+          },
+          {
+            "$id": "Available",
+            "transparency": 0,
+            "foregroundColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "border": true
           }
         ],
         "title": [
@@ -197,6 +240,69 @@
                 "color": "#F8FAFC"
               }
             }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#334155"
+              }
+            },
+            "radius": 4
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "alignment": "left",
+            "fontSize": 12
+          }
+        ],
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "outlineColor": {
+              "solid": {
+                "color": "#334155"
+              }
+            },
+            "padding": 4
           }
         ]
       }

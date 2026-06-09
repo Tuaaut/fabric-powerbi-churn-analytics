@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "pageTitleChurnDrivers",
   "position": {
-    "x": 24,
-    "y": 8,
+    "x": 24.388936854327309,
+    "y": 8.5361278990145575,
     "z": 50,
-    "height": 62,
-    "width": 730,
+    "height": 67.0695763494001,
+    "width": 729.22921194438652,
     "tabOrder": 50
   },
   "visual": {
@@ -22,16 +22,18 @@
                     "value": "Customer Churn Intelligence",
                     "textStyle": {
                       "fontSize": "22pt",
-                      "fontFace": "Segoe UI Semibold",
-                      "color": "#F8FAFC"
+                      "color": "#f8fafc"
                     }
-                  },
+                  }
+                ]
+              },
+              {
+                "textRuns": [
                   {
-                    "value": "\nChurn Drivers: where customer risk concentrates",
+                    "value": "Churn Drivers: where customer risk concentrates",
                     "textStyle": {
                       "fontSize": "10pt",
-                      "fontFace": "Segoe UI",
-                      "color": "#CBD5E1"
+                      "color": "#cbd5e1"
                     }
                   }
                 ]
