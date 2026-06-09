@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "revenueByContract",
   "position": {
-    "x": 449,
-    "y": 438,
-    "z": 5000,
-    "height": 190,
-    "width": 382,
-    "tabOrder": 5000
+    "x": 452.82085826366051,
+    "y": 568.46059357292859,
+    "z": 10000,
+    "height": 189.89261798153504,
+    "width": 383.43701707809959,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -23,11 +23,11 @@
                       "Entity": "gold_dim_contract"
                     }
                   },
-                  "Property": "contract_type"
+                  "Property": "Contract Type"
                 }
               },
-              "queryRef": "gold_dim_contract.contract_type",
-              "nativeQueryRef": "contract_type",
+              "queryRef": "gold_dim_contract.Contract Type",
+              "nativeQueryRef": "Contract Type",
               "active": true
             }
           ]

@@ -23,11 +23,11 @@
                       "Entity": "gold_fact_customer"
                     }
                   },
-                  "Property": "tenure_band"
+                  "Property": "Tenure Band"
                 }
               },
-              "queryRef": "gold_fact_customer.tenure_band",
-              "nativeQueryRef": "tenure_band",
+              "queryRef": "gold_fact_customer.Tenure Band",
+              "nativeQueryRef": "Tenure Band",
               "active": true
             }
           ]
@@ -61,7 +61,7 @@
                     "Entity": "gold_fact_customer"
                   }
                 },
-                "Property": "tenure_band"
+                "Property": "Tenure Band"
               }
             },
             "direction": "Ascending"

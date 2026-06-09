@@ -1,10 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
   "pageOrder": [
     "7a78b56deacdb399ffd8",
     "5035b2e33d139ab5b1a7",
     "customerSegments",
-    "pipelineModelQuality"
+    "pipelineModelQuality",
+    "192c412208ff4821ffa1"
   ],
-  "activePageName": "7a78b56deacdb399ffd8"
+  "activePageName": "192c412208ff4821ffa1"
 }

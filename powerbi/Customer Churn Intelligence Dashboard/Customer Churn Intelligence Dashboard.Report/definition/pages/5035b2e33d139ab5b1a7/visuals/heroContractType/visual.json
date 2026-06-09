@@ -23,11 +23,11 @@
                       "Entity": "gold_dim_contract"
                     }
                   },
-                  "Property": "contract_type"
+                  "Property": "Contract Type"
                 }
               },
-              "queryRef": "gold_dim_contract.contract_type",
-              "nativeQueryRef": "contract_type",
+              "queryRef": "gold_dim_contract.Contract Type",
+              "nativeQueryRef": "Contract Type",
               "active": true
             }
           ]

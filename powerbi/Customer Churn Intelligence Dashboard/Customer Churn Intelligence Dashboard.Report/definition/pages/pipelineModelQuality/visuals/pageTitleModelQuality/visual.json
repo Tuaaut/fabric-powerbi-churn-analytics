@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "pageTitleModelQuality",
   "position": {
     "x": 24,
@@ -22,16 +22,18 @@
                     "value": "Customer Churn Intelligence",
                     "textStyle": {
                       "fontSize": "22pt",
-                      "fontFace": "Segoe UI Semibold",
-                      "color": "#F8FAFC"
+                      "color": "#f8fafc"
                     }
-                  },
+                  }
+                ]
+              },
+              {
+                "textRuns": [
                   {
-                    "value": "\nData Pipeline / Model Quality: proof the numbers are trustworthy",
+                    "value": "Data Pipeline / Model Quality: proof the numbers are trustworthy",
                     "textStyle": {
                       "fontSize": "10pt",
-                      "fontFace": "Segoe UI",
-                      "color": "#CBD5E1"
+                      "color": "#cbd5e1"
                     }
                   }
                 ]
